@@ -1,0 +1,22 @@
+﻿[
+	{
+		"id": "bookmarks",
+		"text": "Toggle CommentBookmarks",
+		"script": "CommentBookmarks.js",
+		"enabled": true,
+		"startup": false,
+		"showDecls": true
+	},
+	{
+		"id": "docs",
+		"text": "Toggle Offline Docs Viewer",
+		"script": "DocsViewer.js",
+		"enabled": true
+	},
+	{
+		"id": "sketch",
+		"text": "Toggle Quick Sketch Pad\tCtrl+Shift+D",
+		"script": "SketchPad.js",
+		"enabled": true
+	}
+]
