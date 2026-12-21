@@ -145,6 +145,11 @@ panel.Layout(
 
 ---
 
+## Support
+If my works helped you in any way, you can [support the project via Revolut](https://revolut.me/josipdrazin).
+
+---
+
 ## License
 
 Released under the **MIT License** — see [`LICENSE`](LICENSE) for details.
